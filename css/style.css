@@ -79,19 +79,59 @@ header h1 {
     color: var(--accent-yellow);
 }
 
+/* PROFILE IMAGE AND CAROUSEL */
+
 .profile-image {
     grid-column: 2 / 3;
     grid-row: 2 / 3;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
 }
 
-.profile-image img {
+.carousel-image-button {
+    display: block;
     width: 180px;
     height: 220px;
+    padding: 0;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.carousel-image-button img {
+    display: block;
+    width: 100%;
+    height: 100%;
     object-fit: cover;
     object-position: center;
+}
+
+.carousel-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 0.5rem;
+}
+
+.carousel-controls button {
+    border: none;
+    background: none;
+    color: var(--primary-color);
+    font-size: 1.2rem;
+    cursor: pointer;
+    padding: 0.3rem;
+}
+
+.carousel-controls button:hover {
+    color: var(--muted-grey);
+}
+
+#image-counter {
+    font-size: 0.85rem;
+    color: var(--muted-grey);
 }
 
 /* MAIN */
@@ -260,11 +300,16 @@ footer {
         align-items: start;
     }
 
-    .profile-image img {
+    /* CAROUSEL */
+
+    .carousel-image-button {
         width: 100%;
         max-width: 140px;
         height: 170px;
-        object-fit: cover;
+    }
+
+    .carousel-controls {
+        gap: 0.5rem;
     }
 
     /* MAIN */
